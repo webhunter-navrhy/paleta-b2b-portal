@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paleta – objednávkový portál pro velkoobchody a výrobce</title>
+<meta name="description" content="Vlastní B2B portál s vaším logem, katalogem a cenami pro každého odběratele. Objednávky chodí 24/7 a rovnou do Pohody nebo Money. Ukázku s vašimi produkty postavíme zdarma.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Paleta – objednávky od odběratelů bez přepisování">
+<meta property="og:description" content="B2B objednávkový portál s vaším logem a ceníky pro každého odběratele. Ukázka zdarma.">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@600;700&family=Geist:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=8f2fcb82">
+</head>
+<body>
+
+<header class="nav" id="top">
+  <div class="nav__in">
+    <a href="#top" class="logo" aria-label="Paleta – úvod">
+      <svg class="logo__mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#121412"/><rect x="14" y="17" width="36" height="7" rx="2" fill="#C6F36B"/><rect x="14" y="29" width="36" height="7" rx="2" fill="#C6F36B"/><rect x="14" y="41" width="9" height="7" rx="2" fill="#C6F36B"/><rect x="27.5" y="41" width="9" height="7" rx="2" fill="#C6F36B"/><rect x="41" y="41" width="9" height="7" rx="2" fill="#C6F36B"/></svg>
+      <span>paleta</span>
+    </a>
+    <nav class="nav__links" aria-label="Hlavní menu">
+      <a href="#funkce">Funkce</a>
+      <a href="#postup">Jak to funguje</a>
+      <a href="#cenik">Ceník</a>
+      <a href="#otazky">Otázky</a>
+    </nav>
+    <div class="nav__right">
+      <a href="#ukazka" class="btn btn--dark">Ukázka zdarma <span class="arr">→</span></a>
+      <button class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </div>
+  <div class="nav__drop">
+    <a href="#funkce">Funkce</a>
+    <a href="#postup">Jak to funguje</a>
+    <a href="#cenik">Ceník</a>
+    <a href="#otazky">Otázky</a>
+  </div>
+</header>
+
+<main>
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="hero__grid" aria-hidden="true"></div>
+  <div class="wrap hero__head">
+    <p class="kicker"><span class="dot"></span>Pro velkoobchody<br>a výrobce</p>
+    <h1 class="h-mega">
+      <span class="l1">Objednávky</span>
+      <span class="l2">od odběratelů</span>
+      <span class="l3">bez přepisování</span>
+    </h1>
+    <div class="hero__aside">
+      <p>Vlastní objednávkový portál s vaším logem, katalogem a&nbsp;cenami pro každého odběratele. Objednávky chodí ve dne v&nbsp;noci a&nbsp;rovnou do Pohody.</p>
+      <a href="#ukazka" class="btn btn--lime btn--lg">Chci ukázku zdarma <span class="arr">→</span></a>
+      <ul class="ticks">
+        <li>S vašimi produkty a logem</li>
+        <li>Bez závazku, stačí odpovědět</li>
+      </ul>
+    </div>
+    <div class="chips" aria-label="Co portál umí">
+      <span class="chip">Katalog</span>
+      <span class="chip">Ceníky na odběratele</span>
+      <span class="chip">Objednat znovu</span>
+      <span class="chip">Export do Pohody</span>
+    </div>
+  </div>
+
+
+  <!-- Stage: obří B2B + tablet na paletě -->
+  <div class="stage">
+    <div class="stage__word" aria-hidden="true">B2B</div>
+
+    <div class="tablet-wrap">
+      <div class="tablet">
+        <div class="tablet__screen">
+          <div class="pt">
+            <div class="pt__top">
+              <div class="pt__logo">VAŠE <i>✦</i> LOGO</div>
+              <div class="pt__search">⌕ <span>Hledat v katalogu… třeba „vrut 4×40“</span></div>
+              <div class="pt__user"><b class="js-cname">Stavebniny Novák</b><span class="pt__cart">🛒 <em class="js-cart">3</em></span></div>
+            </div>
+            <div class="pt__body">
+              <aside class="pt__side">
+                <span class="on">Katalog</span>
+                <span>Objednávky</span>
+                <span>Objednat znovu</span>
+                <span>Faktury</span>
+                <span>Ceník PDF</span>
+              </aside>
+              <div class="pt__main">
+                <div class="pt__hello">
+                  <div>
+                    <small>Dobré ráno,</small>
+                    <strong class="js-cname">Stavebniny Novák</strong>
+                  </div>
+                  <span class="pt__tier js-tier">Ceník B · sleva 12 %</span>
+                </div>
+                <div class="pt__table" role="table" aria-label="Ukázka katalogu">
+                  <div class="pt__row pt__row--h" role="row"><span>Kód</span><span>Produkt</span><span>Balení</span><span>Vaše cena</span><span>Ks</span></div>
+                  <div class="pt__row" role="row"><span>VR-440</span><span>Vrut do dřeva 4×40, žlutý zinek</span><span>200 ks</span><span class="pr" data-base="189"></span><span class="qty">4</span></div>
+                  <div class="pt__row" role="row"><span>KT-M8</span><span>Kotva ocelová M8×75</span><span>50 ks</span><span class="pr" data-base="412"></span><span class="qty">2</span></div>
+                  <div class="pt__row" role="row"><span>HM-630</span><span>Hmoždinka nylon 6×30</span><span>500 ks</span><span class="pr" data-base="236"></span><span class="qty">6</span></div>
+                  <div class="pt__row" role="row"><span>PS-300</span><span>Páska stahovací 4,8×300</span><span>100 ks</span><span class="pr" data-base="98"></span><span class="qty">10</span></div>
+                  <div class="pt__row" role="row"><span>UH-90</span><span>Úhelník spojovací 90×90</span><span>25 ks</span><span class="pr" data-base="545"></span><span class="qty">1</span></div>
+                </div>
+              </div>
+              <aside class="pt__last">
+                <small>Poslední objednávka</small>
+                <strong>28. 11. · 38 položek</strong>
+                <span class="pt__sum js-last">41 290 Kč</span>
+                <button class="pt__again js-again">↻ Objednat znovu</button>
+                <small class="pt__min">Min. odběr: 1 balení</small>
+              </aside>
+            </div>
+            <div class="pt__toast js-toast" role="status" aria-live="polite">✓ Objednávka odeslána · 38 položek</div>
+          </div>
+        </div>
+      </div>
+      <!-- paleta pod tabletem -->
+      <svg class="pallet" viewBox="0 0 900 170" aria-hidden="true">
+        <defs>
+          <linearGradient id="wTop" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#E3C08A"/><stop offset="1" stop-color="#CFA368"/></linearGradient>
+          <linearGradient id="wFront" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#C08E52"/><stop offset="1" stop-color="#A97842"/></linearGradient>
+          <linearGradient id="wBlock" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#9C6D3B"/><stop offset="1" stop-color="#7E5530"/></linearGradient>
+        </defs>
+        <ellipse cx="450" cy="158" rx="430" ry="12" fill="#000" opacity=".12"/>
+        <!-- horní deska v perspektivě -->
+        <polygon points="70,10 830,10 880,52 20,52" fill="url(#wTop)"/>
+        <g stroke="#B88A52" stroke-width="2" opacity=".7">
+          <line x1="190" y1="10" x2="160" y2="52"/><line x1="330" y1="10" x2="315" y2="52"/><line x1="450" y1="10" x2="450" y2="52"/><line x1="570" y1="10" x2="585" y2="52"/><line x1="710" y1="10" x2="740" y2="52"/>
+        </g>
+        <g stroke="#C79C63" stroke-width="1" opacity=".55" fill="none">
+          <path d="M90 24 C 200 20, 260 30, 380 25"/><path d="M500 30 C 600 26, 700 36, 820 31"/><path d="M60 42 C 180 38, 300 46, 420 41"/>
+        </g>
+        <!-- čelo horní desky -->
+        <rect x="20" y="52" width="860" height="26" fill="url(#wFront)"/>
+        <!-- špalky -->
+        <rect x="40" y="78" width="120" height="50" fill="url(#wBlock)"/>
+        <rect x="390" y="78" width="120" height="50" fill="url(#wBlock)"/>
+        <rect x="740" y="78" width="120" height="50" fill="url(#wBlock)"/>
+        <!-- spodní prkno -->
+        <rect x="20" y="128" width="860" height="22" fill="url(#wFront)"/>
+        <g stroke="#8D6133" stroke-width="2" opacity=".5"><line x1="20" y1="78" x2="880" y2="78"/><line x1="20" y1="128" x2="880" y2="128"/></g>
+        <g fill="#6B4826" opacity=".7"><circle cx="70" cy="65" r="3"/><circle cx="130" cy="65" r="3"/><circle cx="420" cy="65" r="3"/><circle cx="480" cy="65" r="3"/><circle cx="770" cy="65" r="3"/><circle cx="830" cy="65" r="3"/><circle cx="70" cy="139" r="3"/><circle cx="130" cy="139" r="3"/><circle cx="420" cy="139" r="3"/><circle cx="480" cy="139" r="3"/><circle cx="770" cy="139" r="3"/><circle cx="830" cy="139" r="3"/></g>
+      </svg>
+    </div>
+
+    <div class="switch" role="group" aria-label="Zobrazit portál jako odběratel">
+      <span class="switch__lbl">Zobrazit jako:</span>
+      <button class="is-on" data-cust="novak">Stavebniny Novák</button>
+      <button data-cust="hobby">Hobby Market</button>
+      <button data-cust="novy">Nový odběratel</button>
+    </div>
+
+    <div class="note note--a" aria-hidden="true">
+      <span>Objednat znovu<br>jedním klikem</span>
+      <svg viewBox="0 0 160 90"><path d="M8 70 C 40 80, 90 70, 120 34" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><path d="M104 36 L122 30 L124 50" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </div>
+    <div class="note note--b" aria-hidden="true">
+      <svg viewBox="0 0 160 90"><path d="M150 72 C 120 84, 60 74, 34 36" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><path d="M50 38 L32 32 L30 52" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span>každý odběratel<br>vidí svoje ceny</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ NAPOJENÍ ============ -->
+<section class="integr" aria-label="Kam chodí objednávky">
+  <div class="wrap integr__in">
+    <p>Objednávky<br>rovnou do</p>
+    <ul>
+      <li>Pohoda</li>
+      <li>Money S3</li>
+      <li>Excel / CSV</li>
+      <li>ABRA · Helios <small>přes API</small></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ TMAVÁ SEKCE ============ -->
+<section class="dark-wrap">
+  <div class="dark">
+    <div class="dark__head">
+      <h2 class="h-big">Méně telefonů.<br><span class="lime">Víc objednávek.</span></h2>
+      <p>Odběratel si objedná v šest ráno z dodávky, v neděli večer z gauče, kdykoli. Vy ráno najdete hotovou objednávku připravenou k importu. Žádné přepisování z e-mailu, žádné „a ještě tam připište“.</p>
+    </div>
+    <div class="dark__body">
+      <figure class="dark__photo">
+        <img src="img/sklad-regal.jpg" alt="Skladník bere kování z označeného regálu" width="1600" height="1067" loading="lazy">
+        <div class="fcard fcard--a">
+          <span class="fcard__ico">●</span>
+          <div><small>Nová objednávka · 6:12</small><strong>Stavebniny Novák</strong><em>38 položek · 41 290 Kč</em></div>
+        </div>
+        <div class="fcard fcard--b">
+          <span class="fcard__ok">✓</span>
+          <div><small>Export do Pohody</small><strong>XML připraveno k importu</strong></div>
+        </div>
+      </figure>
+      <ul class="stats">
+        <li><b>24/7</b><span>objednávky bez telefonu a bez čekání na otevírací dobu</span></li>
+        <li><b>1 klik</b><span>a odběratel zopakuje celou minulou objednávku</span></li>
+        <li><b>20 000</b><span>produktů v tarifu Profi, na míru bez limitu</span></li>
+        <li><b>XML</b><span>každá objednávka rovnou do Pohody nebo Money S3</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FUNKCE (bento) ============ -->
+<section class="feat" id="funkce">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kicker"><span class="dot"></span>Funkce</p>
+      <h2 class="h-big">Všechno, co odběratel<br>potřebuje. <span class="green">Nic navíc.</span></h2>
+    </div>
+
+    <div class="bento">
+      <article class="card card--wide">
+        <div class="card__txt">
+          <h3>Ceníky na odběratele</h3>
+          <p>Každý zákazník vidí po přihlášení svoje ceny a slevy. Velkoodběratel jiné než nový kamarád z vedlejší vesnice, a nikdo neví o tom druhém.</p>
+        </div>
+        <div class="mini mini--prices">
+          <div class="mp__row mp__row--h"><span>Vrut 4×40 · 200 ks</span><span>cena</span></div>
+          <div class="mp__row"><span>Stavebniny Novák</span><b>166 Kč</b></div>
+          <div class="mp__row"><span>Hobby Market</span><b>180 Kč</b></div>
+          <div class="mp__row"><span>Nový odběratel</span><b>189 Kč</b></div>
+        </div>
+      </article>
+
+      <article class="card card--tall card--green">
+        <h3>Objednat znovu</h3>
+        <p>Většina B2B objednávek se opakuje. Odběratel otevře minulou objednávku, upraví dva kusy a odešle.</p>
+        <div class="mini mini--again">
+          <div class="ma__item"><span>28. 11.</span><b>38 položek</b><i>↻</i></div>
+          <div class="ma__item"><span>14. 11.</span><b>35 položek</b><i>↻</i></div>
+          <div class="ma__item"><span>31. 10.</span><b>41 položek</b><i>↻</i></div>
+        </div>
+      </article>
+
+      <article class="card">
+        <h3>Katalog, který se dá prohledat</h3>
+        <p>Kódy, balení, fotky, skladovost. Hledání podle názvu i kódu, kategorie podle vašeho ceníku.</p>
+        <div class="mini mini--search"><span>⌕ hmoždinka 6</span><em>12 výsledků</em></div>
+      </article>
+
+      <article class="card">
+        <h3>Minimální odběr a balení</h3>
+        <p>Portál hlídá násobky balení a minimální objednávku, takže nechodí objednávky na 7 hmoždinek.</p>
+        <div class="mini mini--min"><span class="bad">7 ks</span><span class="arrow">→</span><span class="good">500 ks · 1 bal.</span></div>
+      </article>
+
+      <article class="card card--dark">
+        <h3>Export do Pohody a Money</h3>
+        <p>Objednávka odchází jako XML připravené k importu. Na míru i přímé napojení na ERP přes API.</p>
+        <pre class="mini mini--xml" aria-hidden="true">&lt;ord:order&gt;
+  &lt;ord:number&gt;2026-0412&lt;/ord:number&gt;
+  &lt;ord:partner&gt;Stavebniny Novák&lt;/ord:partner&gt;
+  &lt;ord:items&gt;38&lt;/ord:items&gt;</pre>
+      </article>
+
+      <article class="card card--wide card--photo">
+        <img src="img/sklad-profil.jpg" alt="Pracovník ve výrobě drží hliníkový profil" width="1600" height="1067" loading="lazy">
+        <div class="card__txt">
+          <h3>Vaše logo, vaše doména</h3>
+          <p>Portál běží pod vaší značkou, třeba na objednavky.vasefirma.cz. Odběratel vidí vás, ne nás.</p>
+          <div class="mini mini--url">🔒 objednavky.<b>vasefirma</b>.cz</div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ POROVNÁNÍ ============ -->
+<section class="cmp">
+  <div class="wrap">
+    <div class="sec-head sec-head--split">
+      <h2 class="h-big">Proč ne<br><span class="green">agentura?</span></h2>
+      <p>Portál na zakázku vyjde na stovky tisíc a měsíce čekání. E-shop s B2B doplňkem si zase musíte celý nastavit sami. My vezmeme váš ceník a za pár dní máte hotovo.</p>
+    </div>
+    <div class="cmp__scroll">
+      <table class="cmp__t">
+        <thead>
+          <tr><th></th><th>Excel + e-mail</th><th>Agentura na zakázku</th><th>E-shop s B2B doplňkem</th><th class="us">Paleta</th></tr>
+        </thead>
+        <tbody>
+          <tr><th>Cena</th><td>zdarma, platíte časem</td><td>350 000 – 1 500 000 Kč</td><td>od 1 990 Kč/měs. + e-shop</td><td class="us">od 19 900 Kč + 990 Kč/měs.</td></tr>
+          <tr><th>Do spuštění</th><td>–</td><td>3–9 měsíců</td><td>podle toho, kolik času tomu dáte</td><td class="us">pár dní</td></tr>
+          <tr><th>Ceny na odběratele</th><td>ručně v tabulkách</td><td>ano</td><td>podle tarifu</td><td class="us">ano, každý svoje</td></tr>
+          <tr><th>Do účetnictví</th><td>přepisujete ručně</td><td>ano, na míru</td><td>přes doplňky</td><td class="us">XML do Pohody a Money</td></tr>
+          <tr><th>Kdo to nastaví</th><td>vy</td><td>vy s agenturou</td><td>vy</td><td class="us">my, z vašeho ceníku</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ============ POSTUP ============ -->
+<section class="steps" id="postup">
+  <div class="wrap steps__in">
+    <div class="sec-head">
+      <p class="kicker"><span class="dot"></span>Jak to funguje</p>
+      <h2 class="h-big">Tři kroky.<br><span class="green">Žádný projekt.</span></h2>
+      <p class="hand">ukázka je zdarma<br>a bez závazku</p>
+    </div>
+    <ol class="steps__list">
+      <li>
+        <span class="num">01</span>
+        <div><h3>Pošlete ceník</h3><p>Excel, export z Pohody nebo odkaz na web. Stačí to, co posíláte odběratelům dnes.</p></div>
+      </li>
+      <li>
+        <span class="num">02</span>
+        <div><h3>Dostanete ukázku</h3><p>Portál s vaším logem a vašimi produkty. Proklikáte si ho jako odběratel, zdarma.</p></div>
+      </li>
+      <li>
+        <span class="num">03</span>
+        <div><h3>Pozvete odběratele</h3><p>Nastavíme ceníky, doménu a export. Odběratelé dostanou přístup a objednávky začnou chodit.</p></div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ CENÍK ============ -->
+<section class="price" id="cenik">
+  <div class="wrap">
+    <div class="sec-head sec-head--split">
+      <h2 class="h-big">Jasná cena.<br><span class="green">Bez hodinovek.</span></h2>
+      <p>Jednorázově za spuštění, pak měsíčně za provoz a podporu. Všechny ceny jsou bez DPH.</p>
+    </div>
+    <div class="plans">
+      <article class="plan">
+        <h3>Start</h3>
+        <p class="plan__for">Pro menší velkoobchod nebo výrobce</p>
+        <div class="plan__price"><b>19 900 Kč</b><span>+ 990 Kč měsíčně</span></div>
+        <ul>
+          <li>do 1 000 produktů</li>
+          <li>ceníky a slevy na odběratele</li>
+          <li>objednat znovu, minimální odběr</li>
+          <li>objednávky e-mailem a do Excelu</li>
+          <li>vaše logo a doména</li>
+        </ul>
+        <a href="#ukazka" class="btn btn--line">Chci ukázku</a>
+      </article>
+      <article class="plan plan--hot">
+        <span class="plan__badge">Nejčastější volba</span>
+        <h3>Profi</h3>
+        <p class="plan__for">Pro firmy, které účtují v Pohodě nebo Money</p>
+        <div class="plan__price"><b>34 900 Kč</b><span>+ 1 990 Kč měsíčně</span></div>
+        <ul>
+          <li>do 20 000 produktů</li>
+          <li>všechno ze Startu</li>
+          <li>export XML do Pohody a Money S3</li>
+          <li>víc ceníkových skupin a akční ceny</li>
+          <li>přednostní podpora</li>
+        </ul>
+        <a href="#ukazka" class="btn btn--lime">Chci ukázku <span class="arr">→</span></a>
+      </article>
+      <article class="plan">
+        <h3>Na míru</h3>
+        <p class="plan__for">Pro velké katalogy a vlastní ERP</p>
+        <div class="plan__price"><b>od 49 900 Kč</b><span>+ od 3 990 Kč měsíčně</span></div>
+        <ul>
+          <li>bez limitu produktů</li>
+          <li>všechno z Profi</li>
+          <li>napojení na ERP přes API</li>
+          <li>ABRA, Helios a další</li>
+          <li>úpravy podle vašeho procesu</li>
+        </ul>
+        <a href="#ukazka" class="btn btn--line">Probrat zadání</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="faq" id="otazky">
+  <div class="wrap faq__in">
+    <div class="sec-head">
+      <p class="kicker"><span class="dot"></span>Otázky</p>
+      <h2 class="h-big">Na co se<br><span class="green">ptáte nejvíc</span></h2>
+    </div>
+    <div class="faq__list">
+      <details open>
+        <summary>Napojí se to na Pohodu?</summary>
+        <p>V tarifu Profi odchází každá objednávka jako XML pro Pohodu nebo Money S3 a naimportujete ji pár kliknutími. Přímé napojení na ABRA, Helios a další systémy přes API řešíme v tarifu Na míru.</p>
+      </details>
+      <details>
+        <summary>Naši odběratelé jsou zvyklí volat. Budou to používat?</summary>
+        <p>Telefon nikdo nezakazuje. Portál je pro ty, kdo chtějí objednat sami a kdykoli, typicky brzo ráno nebo večer. Každý, kdo přejde, je o jeden telefonát a jedno přepisování méně.</p>
+      </details>
+      <details>
+        <summary>Máme přes tisíc produktů. Co s tím?</summary>
+        <p>Profi zvládne do 20 000 produktů, Na míru je bez limitu. Katalog naimportujeme z vašeho Excelu nebo exportu z účetnictví.</p>
+      </details>
+      <details>
+        <summary>Poběží portál na naší doméně?</summary>
+        <p>Ano, třeba na objednavky.vasefirma.cz. S nastavením domény pomůžeme.</p>
+      </details>
+      <details>
+        <summary>Komu patří data?</summary>
+        <p>Vám. Katalog, odběratele i objednávky si můžete kdykoli vyexportovat.</p>
+      </details>
+      <details>
+        <summary>Co přesně je ta ukázka zdarma?</summary>
+        <p>Postavíme portál s vaším logem a částí vašich produktů, abyste viděli, jak by to vypadalo u vás. Nic za to neplatíte a k ničemu se nezavazujete.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ KONTAKT ============ -->
+<section class="cta" id="ukazka">
+  <div class="cta__box">
+    <div class="cta__txt">
+      <h2 class="h-big">Pošlete ceník.<br><span class="lime">Ukázku postavíme<br>zdarma.</span></h2>
+      <p>Napište nám pár řádků o tom, co prodáváte a komu. Ozveme se s ukázkou portálu s vaším logem a produkty.</p>
+      <p class="hand hand--lime">odpovíme do druhého dne</p>
+    </div>
+    <form class="form" novalidate>
+      <div class="form__row">
+        <label>Jméno<input name="jmeno" autocomplete="name" required></label>
+        <label>Firma<input name="firma" autocomplete="organization" required></label>
+      </div>
+      <label>E-mail<input name="email" type="email" autocomplete="email" required></label>
+      <label>Kolik máte zhruba produktů?
+        <select name="produkty">
+          <option>do 1 000</option>
+          <option>1 000 – 20 000</option>
+          <option>víc než 20 000</option>
+          <option>nevím</option>
+        </select>
+      </label>
+      <label>Co prodáváte a komu<textarea name="zprava" rows="3" placeholder="Třeba: spojovací materiál, 120 odběratelů, účtujeme v Pohodě"></textarea></label>
+      <button class="btn btn--lime btn--lg" type="submit">Chci ukázku zdarma <span class="arr">→</span></button>
+      <p class="form__ok" role="status" hidden>Díky, máme to. Ozveme se do druhého dne.</p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot__top">
+      <p>Objednávkový portál pro velkoobchody a výrobce.<br>S vaším logem, vašimi cenami a rovnou do Pohody.</p>
+      <nav aria-label="Patička">
+        <a href="#funkce">Funkce</a>
+        <a href="#postup">Jak to funguje</a>
+        <a href="#cenik">Ceník</a>
+        <a href="#otazky">Otázky</a>
+        <a href="#ukazka">Ukázka zdarma</a>
+      </nav>
+    </div>
+    <div class="foot__word" aria-hidden="true">PALETA</div>
+    <div class="foot__bot">
+      <span>© <span class="js-year">2026</span> Paleta</span>
+      <span>Fotky: Shixart1985, Wikimedia Commons, CC BY 2.0</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js?v=a3ccbfb6" defer></script>
+</body>
+</html>
