@@ -94,7 +94,11 @@
       // text
       const idx = p < .3 ? 0 : p < .66 ? 1 : 2;
       steps.forEach((s, i) => s.classList.toggle('is-on', i === idx));
-      if (bar) bar.style.setProperty('--p', p.toFixed(3));
+      if (bar) [[0, .3], [.3, .66], [.66, 1]].forEach(([a, b], i) => {
+        const s = bar.children[i]; if (!s) return;
+        s.style.setProperty('--f', seg(p, a, b).toFixed(3));
+        s.classList.toggle('is-on', i === idx);
+      });
     };
 
     const update = () => {
@@ -111,6 +115,19 @@
     addEventListener('scroll', onScroll, { passive: true });
     addEventListener('resize', () => { measure(); update(); });
     if (document.fonts) document.fonts.ready.then(() => { measure(); update(); });
+  }
+
+  /* ---------- živý čas: kontakt + ciferník ---------- */
+  const times = [...document.querySelectorAll('.live__time, .dial__now')];
+  const hand = document.querySelector('.dial__hand');
+  if (times.length || hand) {
+    const now = () => {
+      const d = new Date(), h = d.getHours(), m = d.getMinutes();
+      const t = h + ':' + String(m).padStart(2, '0');
+      times.forEach(el => { el.textContent = t; });
+      if (hand) hand.style.setProperty('--a', ((h * 60 + m) / 1440 * 360).toFixed(1) + 'deg');
+    };
+    now(); setInterval(now, 30000);
   }
 
   /* ---------- formulář ---------- */

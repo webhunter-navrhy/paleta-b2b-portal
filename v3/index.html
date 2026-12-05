@@ -9,9 +9,9 @@
 <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Caveat:wght@600&family=Geist:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Caveat:wght@600&family=Fraunces:ital,opsz,wght,SOFT@1,9..144,300..500,0..100&family=Onest:wght@400..600&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="img/sklad.jpg" media="(min-width:701px)">
-<link rel="stylesheet" href="paleta.css?v=d7e0ece0">
+<link rel="stylesheet" href="paleta.css?v=72466363">
 </head>
 <body>
 
@@ -68,14 +68,21 @@
 <!-- ============ NABÍDKA HNED POD ÚVODEM ============ -->
 <section class="offer" aria-label="Cena">
   <div class="offer__txt">
-    <p><b>Portál s vaším logem, katalogem a ceníky odběratelů.</b> Z vašeho Excelu nebo exportu z Pohody ho máme hotový za pár dní.</p>
+    <p class="offer__kick">Hotové za pár dní</p>
+    <p><b>Portál s vaším logem, katalogem a ceníky odběratelů.</b> Postavíme ho z vašeho Excelu nebo exportu z Pohody.</p>
   </div>
   <ul class="offer__plans">
     <li><span>Start</span><b>19 900 Kč</b><small>+ 990 Kč měsíčně</small></li>
     <li class="is-hot"><span>Profi · s Pohodou</span><b>34 900 Kč</b><small>+ 1 990 Kč měsíčně</small></li>
     <li><span>Na míru</span><b>od 49 900 Kč</b><small>+ od 3 990 Kč měsíčně</small></li>
   </ul>
-  <a class="offer__more textlink" href="#cenik">Co je v tarifech · ceny bez DPH →</a>
+  <div class="offer__run" aria-hidden="true">
+    <div class="offer__track">
+      <span>Pohoda</span><i></i><span>Money S3</span><i></i><span>ABRA</span><i></i><span>Helios</span><i></i><span>Excel</span><i></i><span>vaše doména</span><i></i><span>ceníky na odběratele</span><i></i><span>objednat znovu</span><i></i>
+      <span>Pohoda</span><i></i><span>Money S3</span><i></i><span>ABRA</span><i></i><span>Helios</span><i></i><span>Excel</span><i></i><span>vaše doména</span><i></i><span>ceníky na odběratele</span><i></i><span>objednat znovu</span><i></i>
+    </div>
+  </div>
+  <a class="offer__more" href="#cenik">Co je v tarifech · ceny bez DPH <span aria-hidden="true">→</span></a>
 </section>
 
 <!-- ============ PROMĚNA: CHAOS → PORTÁL ============ -->
@@ -84,22 +91,25 @@
     <div class="flip__text">
       <ol class="steps">
         <li class="step is-on" data-step="0">
-          <p class="eyebrow"><span class="num">01</span> Dnes</p>
+          <p class="eyebrow"><span class="num">01</span> Dnes u vás</p>
           <h2>Objednávky chodí <em>odevšad.</em></h2>
           <p>Telefon v autě, mail s fotkou papíru, SMS v deset večer. Někdo to pak přepisuje do Pohody – a občas se něco ztratí.</p>
+          <p class="stat"><b>6</b><span>míst, odkud<br>chodí objednávky</span></p>
         </li>
         <li class="step" data-step="1">
           <p class="eyebrow"><span class="num">02</span> S Paletou</p>
           <h2>Složí se <em>do jedné.</em></h2>
           <p>Odběratel objedná sám ve vašem portálu. Hledá ve vašem katalogu, vidí svoje ceny a nespletete si kód zboží.</p>
+          <p class="stat"><b>1</b><span>portál s vaším<br>logem a cenami</span></p>
         </li>
         <li class="step" data-step="2">
           <p class="eyebrow"><span class="num">03</span> Ráno</p>
           <h2>Hotovo <em>v Pohodě.</em></h2>
           <p>Objednávka odejde jako XML do Pohody nebo Money S3. Nikdo nic nepřepisuje, vy jen vychystáte.</p>
+          <p class="stat"><b>0</b><span>řádků přepsaných<br>ručně</span></p>
         </li>
       </ol>
-      <div class="flip__bar" aria-hidden="true"><span></span></div>
+      <div class="flip__bar" aria-hidden="true"><span><i></i>Dnes</span><span><i></i>S Paletou</span><span><i></i>Ráno</span></div>
     </div>
 
     <div class="stage" aria-hidden="true">
@@ -166,59 +176,125 @@
 
 <!-- ============ PROČ PRODÁTE VÍC ============ -->
 <section class="why" id="proc">
-  <p class="why__water" aria-hidden="true">TRŽBY</p>
   <div class="why__head">
+    <p class="eyebrow">Proč prodáte víc</p>
     <h2><span class="serif">Snadné objednání.</span> <span class="heavy">Víc objednávek.</span></h2>
-    <p>Co jde odběrateli snadno, dělá častěji. Portál mu k tomu dá čtyři důvody, které telefon ani e-mail nedají.</p>
+    <p class="why__lead">Co jde odběrateli snadno, dělá častěji. Portál mu k tomu dá čtyři důvody, které telefon ani e-mail nedají.</p>
   </div>
 
-  <div class="why__grid">
-    <article class="card">
-      <div class="snip snip--again">
-        <div><small>Vaše poslední objednávka</small><b>14. 11. · 38 položek · 41 290 Kč</b></div>
-        <span class="pill pill--xs">Objednat znovu</span>
+  <div class="bento">
+    <article class="card card--again">
+      <div class="card__txt">
+        <span class="card__no">01</span>
+        <h3>Objednat znovu jedním klikem</h3>
+        <p>Pravidelný odběratel nic nehledá. Otevře minulou objednávku, upraví počty a odešle. Za minutu je hotovo.</p>
       </div>
-      <h3>Objednat znovu jedním klikem</h3>
-      <p>Pravidelný odběratel nic nehledá. Otevře minulou objednávku, upraví počty a odešle. Za minutu je hotovo.</p>
+      <div class="ui ui--hist" aria-hidden="true">
+        <p class="ui__title">Moje objednávky <span>Stavebniny Novák</span></p>
+        <div class="hist is-top"><time>14. 11.</time><span>38 položek</span><b>41 290 Kč</b><em class="mini-btn">Objednat znovu</em></div>
+        <div class="hist"><time>31. 10.</time><span>35 položek</span><b>38 760 Kč</b><em class="mini-btn mini-btn--ghost">Objednat znovu</em></div>
+        <div class="hist"><time>17. 10.</time><span>41 položek</span><b>44 120 Kč</b><em class="mini-btn mini-btn--ghost">Objednat znovu</em></div>
+        <span class="cursor"></span>
+      </div>
     </article>
 
     <article class="card card--lime">
-      <div class="snip snip--rec">
-        <small>Ke kotvám M8×75 si berou</small>
+      <div class="card__txt">
+        <span class="card__no">02</span>
+        <h3>„K tomu si berou…“</h3>
+        <p>U zboží portál nabídne, co se kupuje s ním. Odběratel přihodí věci, na které by po telefonu zapomněl.</p>
+      </div>
+      <div class="ui ui--rec" aria-hidden="true">
+        <p class="ui__title">Ke kotvám M8×75 si berou</p>
         <div class="rec"><span>Vrták SDS-plus 10 mm</span><b>79 Kč</b><i>+</i></div>
-        <div class="rec"><span>Podložka M8, bal. 100 ks</span><b>39 Kč</b><i>+</i></div>
+        <div class="rec is-added"><span>Podložka M8, bal. 100 ks</span><b>39 Kč</b><i>✓</i></div>
       </div>
-      <h3>„K tomu si berou…“</h3>
-      <p>U zboží portál nabídne, co se kupuje s ním. Odběratel přihodí věci, na které by po telefonu zapomněl.</p>
     </article>
 
-    <article class="card">
-      <div class="snip snip--hours">
-        <div class="hrs hrs--off"><span>Prodejna</span><b>Po–Pá 7:00–15:30</b></div>
-        <div class="hrs hrs--on"><span>Portál</span><b>Po–Ne 0:00–24:00</b></div>
+    <article class="card card--dark">
+      <div class="card__txt">
+        <span class="card__no">03</span>
+        <h3>Otevřeno i v neděli večer</h3>
+        <p>Odběratel objedná, když na to má čas: po zavíračce, o víkendu nebo z auta před stavbou.</p>
       </div>
-      <h3>Otevřeno i v neděli večer</h3>
-      <p>Odběratel objedná, když na to má čas: po zavíračce, o víkendu nebo z auta před stavbou. Objednávka na vás počká.</p>
+      <div class="dial" aria-hidden="true">
+        <div class="dial__ring"></div>
+        <div class="dial__shop"></div>
+        <span class="dial__h dial__h--0">0</span><span class="dial__h dial__h--6">6</span><span class="dial__h dial__h--12">12</span><span class="dial__h dial__h--18">18</span>
+        <div class="dial__hand"></div>
+        <div class="dial__mid"><b class="dial__now">21:40</b><small>teď</small></div>
+      </div>
+      <ul class="dial__key">
+        <li><i class="k-shop"></i>Prodejna Po–Pá 7:00–15:30</li>
+        <li><i class="k-port"></i>Portál nonstop</li>
+      </ul>
     </article>
 
-    <article class="card">
-      <div class="snip snip--reg">
-        <div><small>Nová registrace</small><b>Truhlářství Dvořák, Benešov</b></div>
-        <div class="reg__act"><span class="pill pill--xs">Schválit</span><span class="tag">Ceník C</span></div>
+    <article class="card card--reg">
+      <div class="card__txt">
+        <span class="card__no">04</span>
+        <h3>Noví odběratelé se přihlásí sami</h3>
+        <p>Odkaz na portál dáte na web nebo na fakturu. Nová firma se zaregistruje, vy jen schválíte a přiřadíte ceník.</p>
       </div>
-      <h3>Noví odběratelé se přihlásí sami</h3>
-      <p>Odkaz na portál dáte na web nebo na fakturu. Nová firma se zaregistruje, vy jen schválíte a přiřadíte ceník.</p>
+      <div class="ui ui--reg" aria-hidden="true">
+        <div class="toast">
+          <span class="toast__av">TD</span>
+          <div><small>Nová registrace · před 4 min</small><b>Truhlářství Dvořák, Benešov</b><span class="toast__ic">IČO 087 41 296 · 2 provozovny</span></div>
+        </div>
+        <div class="toast__act">
+          <span class="mini-sel">Ceník C <i>▾</i></span>
+          <em class="mini-btn">Schválit</em>
+        </div>
+      </div>
     </article>
   </div>
+  <p class="why__note">Ukázky rozhraní – firmy a částky jsou smyšlené.</p>
 </section>
 
 <!-- ============ TŘI KROKY ============ -->
 <section class="start">
-  <h2><span class="heavy">Žádný projekt.</span> <span class="serif">Tři kroky.</span></h2>
+  <div class="start__head">
+    <h2><span class="heavy">Žádný projekt.</span> <span class="serif">Tři kroky.</span></h2>
+    <p>Nemusíte nic připravovat ani nic instalovat. Začneme tím, co už máte.</p>
+  </div>
   <ol class="start__list">
-    <li><span class="big">1</span><h3>Pošlete ceník</h3><p>Excel, export z Pohody nebo odkaz na web. Stačí to, co dnes posíláte odběratelům.</p></li>
-    <li><span class="big">2</span><h3>Dostanete ukázku</h3><p>Portál s vaším logem a vašimi produkty. Proklikáte si ho jako odběratel, zdarma.</p></li>
-    <li><span class="big">3</span><h3>Pozvete odběratele</h3><p>Nastavíme ceníky, doménu a export. Odběratelé dostanou přístup a objednávky začnou chodit.</p></li>
+    <li>
+      <p class="start__when"><span class="big">1</span>Dnes</p>
+      <div class="art art--file" aria-hidden="true">
+        <div class="file"><span class="file__ic">X</span><div><b>cenik_2026.xlsx</b><small>1 284 řádků · 312 kB</small></div></div>
+        <div class="file file--b"><span class="file__ic file__ic--p">P</span><div><b>export_pohoda.xml</b><small>odběratelé a ceníky</small></div></div>
+      </div>
+      <h3>Pošlete ceník</h3>
+      <p>Excel, export z Pohody nebo odkaz na web. Stačí to, co dnes posíláte odběratelům.</p>
+    </li>
+    <li>
+      <p class="start__when"><span class="big">2</span>Za pár dní</p>
+      <div class="art art--web" aria-hidden="true">
+        <div class="web">
+          <div class="web__bar"><i></i><i></i><i></i><span>objednavky.vasefirma.cz</span></div>
+          <div class="web__body">
+            <span class="web__logo">VAŠE LOGO</span>
+            <div class="web__row"><s></s><span></span><b>166 Kč</b></div>
+            <div class="web__row"><s></s><span></span><b>363 Kč</b></div>
+            <div class="web__row"><s></s><span></span><b>89 Kč</b></div>
+          </div>
+        </div>
+      </div>
+      <h3>Dostanete ukázku</h3>
+      <p>Portál s vaším logem a vašimi produkty. Proklikáte si ho jako odběratel, zdarma.</p>
+    </li>
+    <li>
+      <p class="start__when"><span class="big">3</span>Spuštění</p>
+      <div class="art art--mail" aria-hidden="true">
+        <div class="invite">
+          <small>Pozvánka · odesláno 120 odběratelům</small>
+          <b>Nově objednávejte online, kdykoli</b>
+          <span class="invite__btn">Přihlásit se do portálu</span>
+        </div>
+      </div>
+      <h3>Pozvete odběratele</h3>
+      <p>Nastavíme ceníky, doménu a export. Odběratelé dostanou přístup a objednávky začnou chodit.</p>
+    </li>
   </ol>
 </section>
 
@@ -232,7 +308,7 @@
     <article class="plan">
       <h3>Start</h3>
       <p class="plan__for">Pro menší katalog</p>
-      <p class="plan__price"><b>19 900 Kč</b><span>+ 990 Kč měsíčně</span></p>
+      <p class="plan__price"><b>19 900 Kč</b><span>+ 990 Kč měsíčně</span><small>provoz vychází na 33 Kč denně</small></p>
       <ul>
         <li>do 1 000 produktů</li>
         <li>ceníky a slevy na odběratele</li>
@@ -246,7 +322,7 @@
       <p class="plan__flag">Objednávky rovnou do Pohody</p>
       <h3>Profi</h3>
       <p class="plan__for">Pro velkoobchod s účetnictvím v Pohodě nebo Money</p>
-      <p class="plan__price"><b>34 900 Kč</b><span>+ 1 990 Kč měsíčně</span></p>
+      <p class="plan__price"><b>34 900 Kč</b><span>+ 1 990 Kč měsíčně</span><small>provoz vychází na 66 Kč denně</small></p>
       <ul>
         <li>do 20 000 produktů</li>
         <li>všechno ze Startu</li>
@@ -254,12 +330,12 @@
         <li>víc ceníkových skupin a akční ceny</li>
         <li>přednostní podpora</li>
       </ul>
-      <a class="pill pill--dark" href="#ukazka">Chci ukázku <span class="arr" aria-hidden="true">↗</span></a>
+      <a class="pill" href="#ukazka">Chci ukázku <span class="arr" aria-hidden="true">↗</span></a>
     </article>
     <article class="plan">
       <h3>Na míru</h3>
       <p class="plan__for">Pro výrobce a velké sortimenty</p>
-      <p class="plan__price"><b>od 49 900 Kč</b><span>+ od 3 990 Kč měsíčně</span></p>
+      <p class="plan__price"><b>od 49 900 Kč</b><span>+ od 3 990 Kč měsíčně</span><small>cenu dostanete předem, napevno</small></p>
       <ul>
         <li>bez limitu produktů</li>
         <li>všechno z Profi</li>
@@ -270,30 +346,37 @@
       <a class="pill pill--ghost" href="#ukazka">Chci ukázku <span class="arr" aria-hidden="true">↗</span></a>
     </article>
   </div>
+  <p class="price__all"><b>Ve všech tarifech:</b> ukázka na vašem zboží zdarma předem · vaše logo a doména · data patří vám</p>
 </section>
 
 <!-- ============ OTÁZKY ============ -->
 <section class="faq">
-  <h2><span class="serif">Na co se</span> <span class="heavy">ptáte.</span></h2>
+  <div class="faq__side">
+    <h2><span class="serif">Na co se</span> <span class="heavy">ptáte.</span></h2>
+    <a class="ask" href="#ukazka">
+      <span class="ask__q">Máte jinou otázku?</span>
+      <span class="ask__a">Napište nám k ukázce, odpovíme do druhého dne. <b aria-hidden="true">→</b></span>
+    </a>
+  </div>
   <div class="faq__list">
     <details open>
-      <summary>Napojí se to na Pohodu?</summary>
+      <summary><span class="faq__n">01</span>Napojí se to na Pohodu?</summary>
       <p>V tarifu Profi odchází každá objednávka jako XML pro Pohodu nebo Money S3 a naimportujete ji pár kliknutími. Přímé napojení na ABRA, Helios a další systémy přes API řešíme v tarifu Na míru.</p>
     </details>
     <details>
-      <summary>Naši odběratelé jsou zvyklí volat. Budou to používat?</summary>
+      <summary><span class="faq__n">02</span>Naši odběratelé jsou zvyklí volat. Budou to používat?</summary>
       <p>Telefon nikdo nezakazuje. Portál je pro ty, kdo chtějí objednat sami a kdykoli, typicky brzo ráno nebo večer. Každý, kdo přejde, je o jeden telefonát a jedno přepisování méně.</p>
     </details>
     <details>
-      <summary>Poběží portál na naší doméně?</summary>
+      <summary><span class="faq__n">03</span>Poběží portál na naší doméně?</summary>
       <p>Ano, třeba na objednavky.vasefirma.cz. S nastavením domény pomůžeme.</p>
     </details>
     <details>
-      <summary>Komu patří data?</summary>
+      <summary><span class="faq__n">04</span>Komu patří data?</summary>
       <p>Vám. Katalog, odběratele i objednávky si můžete kdykoli vyexportovat.</p>
     </details>
     <details>
-      <summary>Co přesně je ta ukázka zdarma?</summary>
+      <summary><span class="faq__n">05</span>Co přesně je ta ukázka zdarma?</summary>
       <p>Postavíme portál s vaším logem a částí vašich produktů, abyste viděli, jak by to vypadalo u vás. Nic za to neplatíte a k ničemu se nezavazujete.</p>
     </details>
   </div>
@@ -302,28 +385,39 @@
 <!-- ============ KONTAKT ============ -->
 <section class="cta" id="ukazka">
   <div class="cta__txt">
+    <p class="live"><span class="live__dot"></span>Teď je <b class="live__time">21:40</b> – váš portál by právě přijímal objednávky.</p>
     <h2><span class="heavy">Otevřeno</span> <span class="serif">nonstop.</span></h2>
-    <p>Pošlete pár řádků o tom, co prodáváte a komu. Postavíme vám ukázku portálu s vaším logem a produkty – zdarma a bez závazku.</p>
-    <p class="cta__small">Odpovíme do druhého dne.</p>
+    <p class="cta__lead">Pošlete pár řádků o tom, co prodáváte a komu. Postavíme vám ukázku portálu s vaším logem a produkty – zdarma a bez závazku.</p>
+    <ul class="cta__get">
+      <li>Ukázka s vaším logem a zbožím</li>
+      <li>Návrh tarifu a pevná cena</li>
+      <li>Odpověď do druhého dne</li>
+    </ul>
   </div>
   <form class="form" novalidate>
+    <p class="form__title">Chci ukázku na svém zboží</p>
     <div class="form__row">
       <label>Jméno<input name="jmeno" autocomplete="name" required></label>
       <label>Firma<input name="firma" autocomplete="organization" required></label>
     </div>
     <label>E-mail<input name="email" type="email" autocomplete="email" required></label>
     <label>Co prodáváte a komu<textarea name="zprava" rows="3" placeholder="Třeba: spojovací materiál, 120 odběratelů, účtujeme v Pohodě"></textarea></label>
-    <button class="pill pill--dark pill--lg" type="submit">Chci ukázku na svém zboží <span class="arr" aria-hidden="true">↗</span></button>
+    <button class="pill pill--dark pill--lg" type="submit">Odeslat <span class="arr" aria-hidden="true">↗</span></button>
     <p class="form__ok" role="status" hidden>Díky, máme to. Ozveme se do druhého dne.</p>
   </form>
 </section>
 
 <footer class="foot">
-  <a class="logo" href="#top"><span class="logo__mark" aria-hidden="true"></span>paleta</a>
-  <p>Objednávkový portál pro velkoobchody a výrobce.</p>
+  <div class="foot__top">
+    <p class="foot__claim">Objednávkový portál pro velkoobchody a výrobce.</p>
+    <nav class="foot__nav" aria-label="Patička">
+      <a href="#jak">Jak to funguje</a><a href="#proc">Proč prodáte víc</a><a href="#cenik">Ceník</a><a href="#ukazka">Ukázka zdarma</a>
+    </nav>
+  </div>
+  <p class="foot__word" aria-hidden="true"><span class="logo__mark"></span>paleta</p>
   <p class="foot__credits">Fotka v úvodu je ilustrační. Odběratelé, zboží a ceny v ukázkách jsou smyšlené.</p>
 </footer>
 
-<script src="paleta.js?v=b0d387cf" defer></script>
+<script src="paleta.js?v=c2baebe6" defer></script>
 </body>
 </html>
